@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana,sans-serif;
+}
+body{
+    background:#eef7f2;
+}
+header{
+    background:#008060;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.container{
+    width:60%;
+    margin:25px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 10px gray;
+}
+h2{
+    text-align:center;
+    color:#008060;
+    margin-bottom:20px;
+}
+label{
+    font-weight:bold;
+}
+input,select,textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px;
+    border:1px solid #aaa;
+    border-radius:6px;
+}
+input:focus,select:focus,textarea:focus{
+    border:2px solid #008060;
+    outline:none;
+}
+.radio input,
+.check input{
+    width:auto;
+    margin-right:5px;
+}
+button{
+    width:100%;
+    padding:12px;
+    background:#008060;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+button:hover{
+    background:#00664d;
+}
+table{
+    width:70%;
+    margin:30px auto;
+    border-collapse:collapse;
+    background:white;
+}
+th{
+    background:#008060;
+    color:white;
+    padding:10px;
+}
+td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+tr:nth-child(even){
+    background:#f2fff8;
+}
+footer{
+    background:#008060;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>ABC Engineering College</h1>
+<p>Student Registration Portal</p>
+</header>
+
+<div class="container">
+
+<h2>Registration Form</h2>
+
+<form>
+
+<label>Student Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Father's Name</label>
+<input type="text" placeholder="Enter father's name">
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Gender</label>
+<div class="radio">
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+</div>
+
+<br><br>
+
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter phone number">
+
+<label>City</label>
+<input type="text" placeholder="Enter city">
+
+<label>Department</label>
+<select>
+<option>Select Department</option>
+<option>CSE</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>IT</option>
+<option>Mechanical</option>
+</select>
+
+<label>12th Percentage</label>
+<input type="number" min="0" max="100">
+
+<label>Upload Certificate</label>
+<input type="file">
+
+<label>Facilities</label>
+<div class="check">
+<input type="checkbox"> Hostel
+<input type="checkbox"> Bus
+<input type="checkbox"> Library
+<input type="checkbox"> Sports
+</div>
+
+<br><br>
+
+<label>Address</label>
+<textarea rows="4" placeholder="Enter address"></textarea>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+<h2>Registered Students</h2>
+
+<table>
+<tr>
+<th>Name</th>
+<th>Department</th>
+<th>Marks</th>
+</tr>
+
+<tr>
+<td>Rahul</td>
+<td>CSE</td>
+<td>91%</td>
+</tr>
+
+<tr>
+<td>Divya</td>
+<td>ECE</td>
+<td>94%</td>
+</tr>
+
+<tr>
+<td>Ajay</td>
+<td>IT</td>
+<td>90%</td>
+</tr>
+
+<tr>
+<td>Meena</td>
+<td>EEE</td>
+<td>93%</td>
+</tr>
+
+<tr>
+<td>Hari</td>
+<td>Mechanical</td>
+<td>88%</td>
+</tr>
+
+</table>
+
+<footer>
+<p>&copy; 2026 ABC Engineering College | Student Registration System</p>
+</footer>
+
+</body>
+</html>
